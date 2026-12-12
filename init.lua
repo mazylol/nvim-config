@@ -39,3 +39,10 @@ require('smear_cursor').setup({});
 vim.schedule(function()
   require "mappings"
 end)
+
+
+vim.filetype.add({
+  extension = {
+    keymap = "dts",
+  },
+})
